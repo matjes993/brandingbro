@@ -1,0 +1,73 @@
+{
+  "name": "brandingbro",
+  "version": "0.1.0",
+  "description": "Brand-as-Code CI/CD pipeline — turn your GitHub repo into a complete brand identity",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "brandingbro": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "node dist/cli/index.js",
+    "lint": "eslint src/",
+    "format": "prettier --write 'src/**/*.ts'",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "generate": "node dist/cli/index.js generate",
+    "init": "node dist/cli/index.js init"
+  },
+  "keywords": [
+    "branding",
+    "brand-identity",
+    "design-system",
+    "design-tokens",
+    "corporate-identity",
+    "brand-book",
+    "ai",
+    "automation",
+    "ci-cd",
+    "abundance",
+    "moonshot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@adobe/leonardo-contrast-colors": "^1.0.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "gray-matter": "^4.0.3",
+    "handlebars": "^4.7.8",
+    "inquirer": "^9.2.23",
+    "js-yaml": "^4.1.0",
+    "litellm": "^0.1.0",
+    "openai": "^4.68.0",
+    "ora": "^8.0.1",
+    "sharp": "^0.33.5",
+    "style-dictionary": "^4.1.0",
+    "svgo": "^3.3.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.7",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.0.0",
+    "eslint": "^9.9.0",
+    "prettier": "^3.3.3",
+    "tsup": "^8.2.4",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "dist",
+    "templates",
+    "prompts",
+    "brand.yml.example"
+  ]
+}

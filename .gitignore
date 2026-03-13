@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.brandingbro/
+*.tgz
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Generated output (kept in PRs, not in main)
+# Uncomment if you don't want generated assets in the repo:
+# .brandingbro/
+
+# Logs
+*.log
+npm-debug.log*

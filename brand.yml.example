@@ -1,0 +1,127 @@
+# ============================================================
+# BrandForge — brand.yml
+# The single source of truth for your brand identity pipeline
+# ============================================================
+# Fill in what you know. Leave blanks for AI generation.
+# The more you provide, the more targeted the output.
+# ============================================================
+
+project:
+  name: "SolarMesh"
+  tagline: "The energy internet"
+  description: |
+    SolarMesh is a peer-to-peer energy trading platform that lets
+    anyone with solar panels sell excess energy directly to their
+    neighbors. Built on blockchain for transparent settlement and
+    IoT sensors for real-time grid balancing.
+
+    We're turning every rooftop into a power plant and every home
+    into an energy entrepreneur.
+  repo: "https://github.com/solarmesh/platform"
+  website: "https://solarmesh.io"
+
+# ============================================================
+# ABUNDANCE FRAMEWORK (Peter Diamandis / Abundance 360)
+# This is the strategic backbone. Fill what you can,
+# BrandForge generates the rest from your project description.
+# ============================================================
+abundance:
+  # Your Massive Transformative Purpose
+  # The grand, audacious reason your project exists
+  # Example: "Making clean energy as free and abundant as sunlight"
+  mtp: "Making clean energy as free and abundant as sunlight"
+
+  # 3 moonshot goals — 10x thinking, not 10% improvements
+  moonshots:
+    - "Power 1 million homes through peer-to-peer energy by 2030"
+    - "Eliminate energy poverty in 10 countries by 2032"
+    - "Make centralized power grids optional by 2035"
+
+  # Map your project to the 6Ds of exponential growth
+  # Leave blank for auto-analysis
+  six_ds:
+    digitize: "Energy production and trading becomes software-defined"
+    deceptive: "Looks like a small neighborhood experiment at first"
+    disruptive: "Utility monopoly business models become untenable"
+    demonetize: "Energy cost approaches zero marginal cost"
+    dematerialize: "Centralized power plants replaced by distributed generation"
+    democratize: "Every building owner becomes an energy producer and trader"
+
+  # Which exponential technologies power your vision?
+  exponential_tech:
+    - "blockchain"
+    - "IoT sensors"
+    - "AI/ML (grid optimization)"
+    - "solar photovoltaics"
+
+# ============================================================
+# AUDIENCE & POSITIONING
+# ============================================================
+audience:
+  primary: "Homeowners with solar installations looking to maximize ROI"
+  secondary: "Municipal governments and community energy cooperatives"
+  psychographic: |
+    Environmentally conscious, tech-comfortable, values independence
+    and community. Believes in decentralization. Early adopter mindset.
+
+# ============================================================
+# BRAND PERSONALITY
+# ============================================================
+personality:
+  # Pick 3-5 traits that define how your brand feels
+  traits:
+    - bold
+    - optimistic
+    - accessible
+    - scientific
+    - community-driven
+
+  # Jungian brand archetypes (pick 1-2)
+  # Options: Innocent, Explorer, Sage, Hero, Outlaw, Magician,
+  #          Regular, Lover, Jester, Caregiver, Creator, Ruler
+  archetypes:
+    - Explorer    # Pioneering new territory
+    - Creator     # Building something that didn't exist
+
+# ============================================================
+# DESIGN PREFERENCES (all optional)
+# ============================================================
+preferences:
+  # Visual style direction
+  style: "tech-forward but warm"
+
+  # How should the colors feel?
+  color_mood: "energetic solar warmth balanced with trustworthy depth"
+
+  # Industry context helps calibrate expectations
+  industry: "clean energy / climate tech"
+
+  # Brands you admire (for style reference, not copying)
+  inspirations:
+    - "Stripe"       # Clean, developer-friendly
+    - "Patagonia"    # Mission-driven, authentic
+    - "Linear"       # Modern, precise, minimal
+
+# ============================================================
+# PIPELINE CONFIGURATION
+# ============================================================
+pipeline:
+  # LLM provider for text generation
+  # Options: openrouter, anthropic, openai, ollama, custom
+  llm_provider: "openrouter"
+  llm_model: "anthropic/claude-sonnet-4-6"
+
+  # Image/SVG generation provider
+  # Options: replicate, together, local
+  image_provider: "replicate"
+  image_model: "recraft-ai/recraft-v3-svg"
+
+  # Set to true to skip PR review checkpoints (not recommended)
+  auto_approve: false
+
+  # Output format preferences
+  output_formats:
+    brand_book: [pdf, html]
+    tokens: [css, json, scss, tailwind]
+    logos: [svg, png]
+    templates: [figma]
